@@ -1,0 +1,24 @@
+
+CRIANDO CENÁRIO HIPOTÉTICO: 
+Você é um analista de perfil de um grande banco, seu trabalho será: Analisar perfil de clientes de alto nível para identificar o padrões de compra, negócios, gastos deste usuário. 
+
+O resultado obtido será usado pelo banco para apoiar decisões e novas ações no modelo de negócio para ampliação nacional com foco em um público alvo específico. 
+A entrega deve conter um resultado em tabelas, avaliações dos perfis e gráficos. 
+
+Considerando as seguintes métricas:
+O resultado será considerado bom se os clientes analisados gastarem um valor considerado no crédito, boas conversões de milhas, bom histórico bancário. Mediano, baixo retorno em crédito, baixos investimentos, não ter um bom histórico bancário. Abaixo do padrão, pouca ou nenhuma movimentação bancária, baixo uso de créditos e milhas.  
+
+Dados disponíveis: A base contém nome completo, idade, profissão, média renda mensal, investimentos.
+
+Critérios de análise: A IA deve classificar os feedbacks por media de renda mensal e investimentos. 
+
+Cuidados e restrições:
+- Use apenas os dados fornecidos.
+
+- Não invente números, causas ou conclusões.
+
+- Não exponha dados pessoais ou sensíveis.
+
+- Se houver informação insuficiente, indique a limitação.
+
+- Use linguagem simples de fácil compreensão e interpretação.
